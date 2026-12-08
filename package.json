@@ -1,0 +1,24 @@
+{
+  "name": "index-makarova",
+  "version": "1.0.0",
+  "description": "[Jitsi](https://meet.jit.si/32isr) [Телемост](https://telemost.yandex.ru/j/22268504076328)",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/31ISR/index-makarova.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/31ISR/index-makarova/issues"
+  },
+  "homepage": "https://github.com/31ISR/index-makarova#readme",
+  "dependencies": {
+    "bootstrap": "^5.3.2"
+  }
+}
